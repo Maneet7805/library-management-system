@@ -1,0 +1,143 @@
+{
+    "members": {
+        "M001": {
+            "name": "Maneet Mehta",
+            "password": "$2b$12$6bcn3Q2zQqe1KJFJUNJ3vu7Lc.9uxw9OJFNRvv4Fo/I/E76ZeXSB2"
+        },
+        "M002": {
+            "name": "Micheal Smith",
+            "password": "$2b$12$zQMD.sX13ge6sy9J6gvYCOkDj2Ii9mGf3d5o6kJNTZ3/9fMhmRJsG"
+        },
+        "M003": {
+            "name": "Emily Davis",
+            "password": "$2b$12$NNd9nIzBJbqbCi//QqfgBuUto7hr3q4Gh1ul4vfSonfIeMB4rOMxW"
+        },
+        "M004": {
+            "name": "David Brown",
+            "password": "$2b$12$RikbYlmUhE4IeNLOIjF3e./8T3cWS1t5koQJznCBX6OqU1hvQ8T5O"
+        },
+        "M005": {
+            "name": "Sophia Wilson",
+            "password": "$2b$12$LWzosf9yKt8qW2Sk0yK1jeph.F6G5EpmlKpLTgNrr/g/rJCZBrJtW"
+        }
+    },
+    "librarians": {
+        "L001": {
+            "name": "James Anderson",
+            "password": "$2b$12$DiO/pBZ/NdkSOoSAm4LeBeZZptwXncCN4MyBg1BuoPjqgIX/Wp0A2"
+        },
+        "L002": {
+            "name": "Maria Garcia",
+            "password": "$2b$12$MBGD2.A2NVI9Pb6NzWiHiu91NDYsx6gLVVwujpbDqVnXl21XeNxk2"
+        },
+        "L003": {
+            "name": "Robert Martinez",
+            "password": "$2b$12$fjTCqoDbA.BZ1H6hVxK1q.JyfqyM4r5/GLl/8sf7g4Znjn.dgH5KW"
+        },
+        "L004": {
+            "name": "Jessica Thompson",
+            "password": "$2b$12$QYEhVdSGKJcXrLZAlcIpZuzSZxV7UEYlRmDShMYK8in96Fc73zub6"
+        },
+        "L005": {
+            "name": "William Lee",
+            "password": "$2b$12$et2OQE6H7uAWVv85XVmgauVdFgNekUWayCJh4wQcvFOi6PEv/jgGm"
+        }
+    },
+    "books": {
+        "B001": {
+            "title": "Python Programming",
+            "author": "Mary Jane",
+            "year": "2021",
+            "available": false
+        },
+        "B002": {
+            "title": "Data Structures",
+            "author": "Jane Doe",
+            "year": "2019",
+            "available": true
+        },
+        "B003": {
+            "title": "Machine Learning",
+            "author": "Maneet Mehta",
+            "year": "2022",
+            "available": true
+        },
+        "B004": {
+            "title": "Web Development",
+            "author": "Michael Brown",
+            "year": "2022",
+            "available": true
+        },
+        "B005": {
+            "title": "Database Management",
+            "author": "Sarah Connor",
+            "year": "2023",
+            "available": false
+        },
+        "B006": {
+            "title": "Software Engineering",
+            "author": "Laura Wilson",
+            "year": "2020",
+            "available": true
+        },
+        "B007": {
+            "title": "Networking",
+            "author": "Kevin Wilson",
+            "year": "2020",
+            "available": false
+        },
+        "B008": {
+            "title": "Artificial Intelligence",
+            "author": "Elaine Taylor",
+            "year": "2022",
+            "available": true
+        },
+        "B009": {
+            "title": "Cybersecurity Fundamentals",
+            "author": "Mark Adams",
+            "year": "2021",
+            "available": true
+        },
+        "B010": {
+            "title": "Cloud Computing",
+            "author": "Nina Patel",
+            "year": "2023",
+            "available": true
+        },
+        "B011": {
+            "title": "Game Development",
+            "author": "Chris Johnson",
+            "year": "2020",
+            "available": true
+        },
+        "B012": {
+            "title": "Mobile App Development",
+            "author": "Sophia Turner",
+            "year": "2021",
+            "available": true
+        }
+    },
+    "loaned_books": {
+        "M001": [
+            {
+                "title": "Python Programming",
+                "loan_date": "2024-10-28",
+                "due_date": "2024-11-11",
+                "overdue_fees": 0
+            },
+            {
+                "title": "Networking",
+                "loan_date": "2024-10-29",
+                "due_date": "2024-11-12",
+                "overdue_fees": 0
+            },
+            {
+                "title": "Database Management",
+                "loan_date": "2024-10-29",
+                "due_date": "2024-11-12",
+                "overdue_fees": 0
+            }
+        ],
+        "M002": []
+    }
+}
