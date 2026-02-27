@@ -7,6 +7,7 @@ Features include book lending, user management, and tracking borrowed books.
 - JSON
 
 ## Features
+- Login and registration with password encryption
 - Add, update, remove, view books
 - Register and manage library users
 - Borrow and return books
@@ -17,4 +18,4 @@ Features include book lending, user management, and tracking borrowed books.
 2. Open terminal in project folder.
 3. Run the program:
 ```bash
-python main.py
+python Library_Management_System.py
